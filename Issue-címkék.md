@@ -111,3 +111,10 @@ A mindenkor [aktuális lista itt][labels-tag] érhető el.
 [labels-type]: https://github.com/Pepita73/webproghu_dev/labels?utf8=%E2%9C%93&q=Type%3A
 [labels-scope]: https://github.com/Pepita73/webproghu_dev/labels?utf8=%E2%9C%93&q=Scope%3A
 [labels-tag]: https://github.com/Pepita73/webproghu_dev/labels?utf8=%E2%9C%93&q=Tag%3A
+
+---
+
+Vonatkozó issue(k):
+
+- [#19 - Issue címkék](https://github.com/Pepita73/webproghu_dev/issues/19)
+- [#23 - Issue címkék dokumentálása](https://github.com/Pepita73/webproghu_dev/issues/23)
