@@ -10,6 +10,10 @@ Ezeken kívül megengedett ideiglenes, kísérleti branchek létrehozása is. Ha
 
 A release branchek is ideiglenes élettartamúak. `develop`-ról indulnak, amikor a következő verzió minden szükséges issueja megoldásra került, hogy a következő verzió fejlesztését ne tartsák fel az élesítés közben felmerülő problémák. A release branchekről is indíthatóak issue branchek, de ezek új funkcionalitást nem tartalmazhatnak, csak bugfix történik ezen az ágon. Amikor minden rendben van a release branchen lévő verzióval és élesíthető, akkor be kell merge-ölni `master`-be, és itt `master`-t meg kell tagelni a megfelelő verzióval. Ezután a release branchen végrehajtott esetleges módosításokat vissza kell vezetni `develop`-ba egy `master -> develop` merge által.
 
+## Milestone-ok
+
+Az egyes verziókhoz szükséges issuekat milestone-ok alá rendezzük. Ha egy adott milestone minden issueja elkészül, és nem várható, hogy új igény merül fel vele kapcsolatban, akkor el lehet indítani a release folyamatot.
+
 # Branch nevek
 
 - Éles verzió: `master`
@@ -49,9 +53,13 @@ Vonatkozó issue(k):
 
 - [#17 - Branching][#17]
 - [#27 - Branching dokumentálása][#27]
+- [#28 - Mik legyenek a milestone-ok?][#28]
+- [#29 - Milestones dokumentálása][#29]
 
 [successful-branching]: https://nvie.com/posts/a-successful-git-branching-model/?
 [bus-factor]: https://en.wikipedia.org/wiki/Bus_factor
 [git-flow]: https://github.com/petervanderdoes/gitflow-avh
 [#17]: https://github.com/Pepita73/webproghu_dev/issues/17
 [#27]: https://github.com/Pepita73/webproghu_dev/issues/27
+[#28]: https://github.com/Pepita73/webproghu_dev/issues/28
+[#29]: https://github.com/Pepita73/webproghu_dev/issues/29
