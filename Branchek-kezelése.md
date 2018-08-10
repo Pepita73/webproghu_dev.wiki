@@ -17,7 +17,7 @@ Ha egy fejlesztéssel járó issue hozzánk lett rendelve, első dolgunk, hogy a
 Git flow:
 ``` shell
 # az i- prefixet a git flow hozzáteszi a branch nevéhez
-$ git flow featuer start 123-foobar-implementacio
+$ git flow feature start 123-foobar-implementacio
 ```
 
 Git:
