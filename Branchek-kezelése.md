@@ -53,7 +53,7 @@ $ git checkout i-123-foobar-implementacio
 
 Git flow esetén:
 ``` shell
-$ git flow checkout 123-foobar-implementacio
+$ git flow feature checkout 123-foobar-implementacio
 ```
 
 ## Issue-n végzett munka befejezése
