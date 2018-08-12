@@ -58,6 +58,8 @@ $ git flow feature checkout 123-foobar-implementacio
 
 ## Issue-n végzett munka befejezése
 
+Mivel `develop` és `master` védett branchek, és csak pull request által merge-ölhető beléjük kód, a git flow erre vonatkozó parancsai (`git flow [...] finish`) nem használhatóak a különböző branchek lezárására, hanem a következők szerint kell eljárni:
+
 Ha úgy gondoljuk, megoldottuk az issue-ban szerplő problémát, pusholjuk a még nem publikált módosításainkat, majd hozzunk létre egy pull requestet githubon. Fontos, hogy a merge célpontjául a megfelelő branchet válasszuk ki. Ebben az esetben ez a `develop` branch.
 
 Ha a review során még módosításokra lesz szükség, commitoljuk és pusholjuk őket.
