@@ -88,6 +88,8 @@ Egy issue több területet is érinthet, így ezekből szükség esetén több i
 
 - "**Scope: meta**": A projekttel és menedzselésével kapcsolatos issue.
 
+- "**Scope: hosting**": A tárhellyel kapcsolatos issue.
+
 A mindenkor [aktuális lista itt][labels-scope] érhető el.
 
 # Jelölő címkék [Tag: \*]
